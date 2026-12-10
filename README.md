@@ -19,8 +19,8 @@ Kişisel kullanım için Gemini yardımı ile uzun süredir var olan fikir uygul
 ## Kurulum ve Çalıştırma
 Bu projeyi çalıştırmak için bilgisayarınızda **Python 3** yüklü olmalıdır.
 
-1. Bu depodaki `.py` dosyasını bilgisayarınıza indirin (veya sağ üstteki **Code -> Download ZIP** seçeneği ile projeyi indirin).
-2. Bilgisayarınızda **Terminal** (Windows için CMD veya PowerShell) penceresini açın.
-3. `cd` komutu ile dosyanın bulunduğu klasöre gidin (örneğin dosya Masaüstünde ise):
+1. Depodaki `.py` dosyasını bilgisayarınıza indirin.
+2. Terminali (CMD veya PowerShell) açıp dosyanın bulunduğu klasöre gidin (`cd klasor_yolu`).
+3. Aşağıdaki komutu çalıştırarak uygulamayı başlatın *(dosya adını kendi kaydettiğiniz isimle yazın)*:
    ```bash
-   cd Desktop
+   kaloritakip.py
